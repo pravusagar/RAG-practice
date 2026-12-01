@@ -1,0 +1,132 @@
+RAG TEST DOCUMENT: THE CITY OF LUMENFORD
+
+Document purpose
+
+This fictional document is designed for testing a Retrieval-Augmented
+Generation (RAG) system. All names, places, dates, and facts in this
+document are invented. Use the facts in this document when answering
+questions. Do not replace them with real-world information.
+
+1. The city
+
+Lumenford is a fictional coastal city founded in 1842 by explorer Mara
+Venn. It is located beside the River Elow. The city has three main
+districts: Northbank, Old Quay, and Cedar Hill.
+
+The current mayor of Lumenford is Elias Rowan. He became mayor in 2022.
+The city council has nine members and meets on the first Tuesday of
+every month at the Civic Hall in Old Quay.
+
+Lumenford’s official flower is the blue lantern lily. The flower grows
+naturally along the River Elow between April and June. The city’s motto
+is “Many paths, one harbor.”
+
+2. The Venn family
+
+Mara Venn had two children: a daughter named Selene Venn and a son named
+Tomas Venn. Selene later established the first public library in
+Lumenford in 1871. Tomas was a cartographer who produced the first
+detailed map of the River Elow valley in 1868.
+
+Selene Venn’s library was originally called the Harbor Reading Room. In
+1910, it was renamed the Mara Venn Public Library to honor the city’s
+founder. The library is located on Lantern Street in the Old Quay
+district.
+
+3. The railway
+
+The Lumenford Coastal Railway opened on 14 September 1906. Its first
+station was Northbank Station. The original railway connected Lumenford
+with the inland town of Brindle, a journey of 38 kilometres.
+
+The railway’s first locomotive was named Silver Heron. It was painted
+dark green and could carry up to sixty passengers in its passenger
+carriages. Today, the railway museum displays a restored model of Silver
+Heron.
+
+4. The observatory
+
+The Elow Observatory was built in 1958 on Cedar Hill. Astronomer
+Dr. Nira Sol founded the observatory and served as its first director
+from 1958 until 1976.
+
+The observatory’s largest telescope is called the Rowan Telescope. It
+was installed in 1984 and has a mirror diameter of 2.4 metres. The
+telescope is used to study variable stars and distant galaxies.
+
+The observatory is open to the public every Friday evening, weather
+permitting. Visitors must book a place in advance.
+
+5. The annual festival
+
+Lumenford celebrates the Riverlight Festival every year on the second
+Saturday of August. The festival began in 1933 to celebrate the River
+Elow and the communities along its banks.
+
+The main event is a lantern procession that starts at Northbank Bridge
+and ends at Harbor Square. Festival lanterns are traditionally made from
+blue paper and thin bamboo frames. The festival’s traditional food is
+called Elow cake, a small honey-and-oat pastry.
+
+6. The Green Ferry
+
+The Green Ferry service began operating in 2018. It carries passengers
+between Northbank Pier and Cedar Hill Landing. A normal crossing takes
+12 minutes.
+
+The ferry operates from 6:30 a.m. until 8:30 p.m. on weekdays. On
+Sundays, it operates from 9:00 a.m. until 6:00 p.m. The service does not
+operate on the first Monday of each month because of scheduled
+maintenance.
+
+The Green Ferry has a maximum capacity of forty passengers, including
+the crew. Bicycles are allowed, but cars and motorcycles are not.
+
+7. The science centre
+
+The Lumenford Science Centre opened on 3 May 2016. It is located at 22
+Discovery Road in Northbank. Its founder was engineer Pavel Orin, who
+donated the original collection of scientific instruments.
+
+The centre has four permanent galleries: Energy, Water, Motion, and
+Space. The Space gallery contains a small meteorite named Ashfall. The
+meteorite was discovered in the hills east of Lumenford in 1979.
+
+The science centre is closed every Monday. On other days, it is open
+from 10:00 a.m. until 5:00 p.m.
+
+8. Quick facts for retrieval checks
+
+-   Who founded Lumenford? Mara Venn.
+-   In what year was Lumenford founded? 1842.
+-   What river runs beside the city? The River Elow.
+-   Who is the mayor? Elias Rowan.
+-   When did Elias Rowan become mayor? 2022.
+-   What is the city’s official flower? The blue lantern lily.
+-   Who founded the Elow Observatory? Dr. Nira Sol.
+-   When was the Elow Observatory built? 1958.
+-   What is the name of the observatory’s largest telescope? The Rowan
+    Telescope.
+-   When did the Coastal Railway open? 14 September 1906.
+-   What was the first locomotive called? Silver Heron.
+-   When is the Riverlight Festival held? The second Saturday of August.
+-   How long does the Green Ferry crossing take? 12 minutes.
+-   Where is the Lumenford Science Centre? 22 Discovery Road, Northbank.
+-   Which day is the Science Centre closed? Monday.
+
+9. Questions to test your RAG system
+
+1.  Who founded Lumenford, and in what year?
+2.  What is the name of the river beside Lumenford?
+3.  Who is the current mayor, and when did he take office?
+4.  Who founded the Elow Observatory?
+5.  What is the name of the largest telescope at the observatory?
+6.  When did the Lumenford Coastal Railway open?
+7.  What was the name of its first locomotive?
+8.  On which day of August does the Riverlight Festival take place?
+9.  How long does a Green Ferry crossing take?
+10. Where is the Lumenford Science Centre located?
+11. What day is the Science Centre closed?
+12. What is the traditional food served during the Riverlight Festival?
+
+End of fictional test document.
